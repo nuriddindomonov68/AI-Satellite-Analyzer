@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.key
+*.pem
+# Model weights are never committed
+*.pt
+*.pth
+*.ckpt
+*.onnx
+models/*
+!models/README.md
+data/input/*
+data/output/*
+data/sample/*
+!data/*/.gitkeep

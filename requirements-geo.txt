@@ -1,0 +1,3 @@
+# OPTIONAL: GeoTIFF reading. If this fails to import (e.g. blocked by Windows Application
+# Control) the app still works for PNG/JPG and tells you why on the Diagnostics page.
+rasterio>=1.3.9,<1.5

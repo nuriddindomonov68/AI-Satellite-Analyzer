@@ -1,0 +1,24 @@
+# Core – Python 3.11, Windows 10/11 (all have prebuilt wheels). Ranges avoid pin conflicts.
+numpy>=1.26,<2.0
+Pillow>=10.0
+opencv-python-headless>=4.8,<4.11
+
+# Deep learning / detection (CPU wheels from PyPI on Windows; GPU users: see pytorch.org)
+torch>=2.2,<2.6
+torchvision>=0.17,<0.21
+ultralytics>=8.2,<9.0
+
+# Geospatial (rasterio is OPTIONAL -> requirements-geo.txt)
+shapely>=2.0,<3.0
+pyproj>=3.6,<4.0
+geopandas>=0.14,<1.1
+pyogrio>=0.7          # shapefile/GeoJSON file I/O backend for geopandas
+folium>=0.16,<1.0
+
+# Interface
+streamlit>=1.40,<2.0
+streamlit-folium>=0.22
+plotly>=5.20,<6.0
+
+# Testing
+pytest>=8.0
